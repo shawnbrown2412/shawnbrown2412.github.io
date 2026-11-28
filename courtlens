@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shawntaay Brown | Basketball Analytics</title>
+  <title>Shawntay Brown | Basketball Analytics</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="header-content">
-      <h1>Shawntaay Brown</h1>
+      <h1>Shawntay Brown</h1>
       <p>Statistics · Data Science · Mathematics · Computer Programming</p>
     </div>
   </header>
@@ -101,7 +101,7 @@
   </div>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Shawntaay Brown. All rights reserved.</p>
+    <p>&copy; 2026 Shawntay Brown. All rights reserved.</p>
   </footer>
 </body>
 </html>
