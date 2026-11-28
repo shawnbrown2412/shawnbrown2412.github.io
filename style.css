@@ -330,6 +330,33 @@ th {
   margin: 0;
 }
 
+/* Homepage welcome banner and profile photo */
+
+.home-welcome-banner {
+  margin-bottom: 24px;
+  padding: 22px 20px;
+  background: linear-gradient(135deg, var(--pink-soft), var(--pink));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.home-welcome-banner h2 {
+  margin: 0;
+  color: var(--pink-deep);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.page-intro .profile-photo {
+  display: block;
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 14px;
+}
+
 /* Responsive layout */
 
 @media (max-width: 760px) {
@@ -389,3 +416,4 @@ th {
     padding: 9px;
   }
 }
+
