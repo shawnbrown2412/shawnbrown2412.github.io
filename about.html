@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Shawntay Brown</title>
+  <title>About | Shawntay Brown</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="site-header">
     <div class="header-content">
       <h1>Shawntay Brown</h1>
-      <p>Statistics · Data Science · Basketball Analytics</p>
+      <p>Statistics · Data Science · Sports Analytics</p>
     </div>
   </header>
 
   <nav class="main-nav">
-    <a href="index.html" class="selected">Home</a>
-    <a href="about.html">About</a>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="selected">About</a>
     <a href="all-things-nba.html">All Things NBA</a>
     <a href="teaching.html">Teaching</a>
     <a href="projects.html">Projects</a>
@@ -24,43 +25,82 @@
     <a href="contact.html">Contact</a>
   </nav>
 
-  <section class="page-banner">
-    <h2>Home</h2>
-    <p>Statistics, data science, and the questions that inspire me.</p>
-  </section>
+  <div class="banner">
+    <div class="banner-content">
+      <h2>About Me</h2>
+      <p>A little about my background, interests, and the things I enjoy beyond data.</p>
+    </div>
+  </div>
 
-  <div class="page-layout">
+  <main class="page-layout">
     <aside class="sidebar">
-      <h3>About Me</h3>
-      <p>
-        My academic background brings together family science, mathematics,
-        statistics, and data science. I enjoy exploring questions across
-        different fields, including sports analytics.
-      </p>
+      <section class="sidebar-section">
+        <h3>About</h3>
+        <p>My academic background, interests, and life outside of school and work.</p>
+      </section>
+
+      <section class="sidebar-section">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#background">My Background</a></li>
+          <li><a href="#interests">My Interests</a></li>
+          <li><a href="#beyond-data">Beyond the Data</a></li>
+        </ul>
+      </section>
     </aside>
 
-    <main class="main-content">
-      <section class="content-section">
+    <div class="page-content">
+      <section class="content-section" id="background">
+        <h2>My Background</h2>
         <p>
-          I’m Shawntay Brown. My academic path brings together family science,
-          mathematics, statistics, and data science. I’m interested in using
-          data to explore questions across different fields, including sports
-          analytics.
+          I earned my B.S. in Family Science from the University of Maryland,
+          with a minor in Humanities, Health, and Medicine. I’m continuing my
+          education at American University, where I’m pursuing an M.S. in
+          Statistics and a Graduate Certificate in Data Science.
         </p>
-
         <p>
           I’m also pursuing an undergraduate certificate in Computer
           Programming and working toward a B.A. in Mathematics with a
           concentration in Applied Mathematics at Southern New Hampshire
           University.
         </p>
+        <p>
+          My interests include statistics, data science, and sports analytics.
+          I enjoy exploring how these areas can be used to investigate
+          questions and understand patterns in data.
+        </p>
       </section>
-    </main>
-  </div>
+
+      <section class="content-section" id="interests">
+        <h2>My Interests</h2>
+        <p>
+          Basketball is one of my favorite interests, and I’m a Washington
+          Wizards fan. I also enjoy tennis; growing up, Serena Williams was
+          my favorite tennis player.
+        </p>
+        <p>
+          I love traveling to new places and making time to enjoy the world
+          around me.
+        </p>
+      </section>
+
+      <section class="content-section" id="beyond-data">
+        <h2>Beyond the Data</h2>
+        <p>
+          Outside of school and work, I enjoy swimming, going for walks, and
+          taking car rides. I especially love when the cherry blossoms bloom
+          in Washington, DC.
+        </p>
+        <p>
+          Whether I’m exploring somewhere new or enjoying a familiar place,
+          I appreciate having time to relax and take in my surroundings.
+        </p>
+      </section>
+    </div>
+  </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Shawntay Brown. All rights reserved.</p>
+    <p>© 2026 Shawntay Brown</p>
   </footer>
 </body>
 </html>
-
