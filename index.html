@@ -1,186 +1,116 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shawntay Brown's portfolio in statistics, data science, teaching, and basketball analytics.">
-  <title>Shawntay Brown | Welcome</title>
+  <title>Home | Shawntay Brown</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div id="main">
+  <header class="site-header">
+    <div class="header-content">
+      <h1>Shawntay Brown</h1>
+      <p>Statistics · Data Science · Sports Analytics</p>
+    </div>
+  </header>
 
-    <header class="site-header">
-      <div class="logo">
-        <a href="index.html">Shawntay Brown</a>
-        <p>Statistics · Data Science · Sports Analytics</p>
-      </div>
+  <nav class="main-nav">
+    <a href="index.html" class="selected">Home</a>
+    <a href="about.html">About</a>
+    <a href="all-things-nba.html">All Things NBA</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 
-      <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li class="selected"><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
+  <div class="banner">
+    <div class="banner-content">
+      <h2>Welcome</h2>
+      <p>Exploring data, statistics, and the stories behind the numbers.</p>
+    </div>
+  </div>
+
+  <main class="page-layout">
+    <aside class="sidebar">
+      <section class="sidebar-section">
+        <h3>Currently</h3>
+        <p>
+          Graduate student studying statistics and data science, with interests
+          in sports analytics and applied research.
+        </p>
+      </section>
+
+      <section class="sidebar-section">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
           <li><a href="all-things-nba.html">All Things NBA</a></li>
           <li><a href="teaching.html">Teaching</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="resume.html">Resume</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
-      </nav>
-    </header>
+      </section>
+    </aside>
 
-    <main id="site_content">
+    <div class="page-content">
+      <section class="page-intro">
+        <img
+          src="profile.jpg"
+          alt="Photo of Shawntay Brown"
+          class="profile-photo"
+        >
 
-      <section class="banner" aria-label="Portfolio banner">
-        <div class="banner-content">
-          <p class="eyebrow">Welcome to my portfolio</p>
-          <h1>Turning data into meaningful insights</h1>
-          <p>Statistics, data science, teaching, and basketball analytics</p>
-        </div>
+        <h2>Welcome to My Portfolio</h2>
+        <p>
+          I’m Shawntay Brown, a statistics and data science student interested
+          in using data to explore questions across different fields. My
+          interests include sports analytics, applied statistics, and research.
+        </p>
+        <p>
+          This site brings together my projects, teaching experience, and
+          interests. Take a look around to learn more about my work and the
+          topics I enjoy exploring.
+        </p>
       </section>
 
-      <div class="home-layout">
+      <section class="content-section">
+        <h2>Explore My Work</h2>
 
-        <aside class="sidebar">
-          <section class="sidebar-section">
-            <h2>Currently</h2>
-
-            <h3>Graduate Study</h3>
+        <div class="card-grid">
+          <article class="content-card">
+            <h3>All Things NBA</h3>
             <p>
-              Pursuing an M.S. in Statistics at American University,
-              with expected graduation in May 2027.
+              My basketball analytics project, featuring data-driven
+              explorations of the NBA.
             </p>
+            <a href="all-things-nba.html">Explore All Things NBA</a>
+          </article>
 
+          <article class="content-card">
+            <h3>Projects</h3>
+            <p>
+              A collection of projects across sports analytics, data science,
+              and other areas of interest.
+            </p>
+            <a href="projects.html">View Projects</a>
+          </article>
+
+          <article class="content-card">
             <h3>Teaching</h3>
             <p>
-              Graduate Teaching Assistant at American University,
-              supporting undergraduate statistics instruction.
+              Learn about my teaching and academic support experience.
             </p>
-
-            <h3>Portfolio</h3>
-            <p>
-              Developing <a href="all-things-nba.html">All Things NBA</a>,
-              a basketball analytics portfolio.
-            </p>
-          </section>
-
-          <section class="sidebar-section">
-            <h2>Explore</h2>
-            <ul>
-              <li><a href="all-things-nba.html">All Things NBA</a></li>
-              <li><a href="projects.html">Data Projects</a></li>
-              <li><a href="teaching.html">Teaching Experience</a></li>
-              <li><a href="resume.html">Resume</a></li>
-            </ul>
-          </section>
-        </aside>
-
-        <div class="home-content">
-
-          <section class="content-section welcome-section">
-            <h2>Welcome!</h2>
-
-            <img
-              src="profile.jpg"
-              alt="Photo of Shawntay Brown"
-              class="profile-photo"
-            >
-
-            <p>
-              My name is <strong>Shawntay Brown</strong>. I am a graduate
-              student in Statistics at American University with an academic
-              background in Family Science and a growing focus on mathematics,
-              data science, and applied statistical methods.
-            </p>
-
-            <p>
-              I’m interested in using data to investigate real-world questions
-              and communicate findings clearly. My interests include sports
-              analytics, public health, education, and other areas where
-              quantitative analysis can be useful.
-            </p>
-
-            <p>
-              This portfolio brings together my academic background, teaching
-              experience, and projects. It also features
-              <a href="all-things-nba.html">All Things NBA</a>, my basketball
-              analytics work.
-            </p>
-          </section>
-
-          <section class="content-section">
-            <h2>Education</h2>
-
-            <ul class="education-list">
-              <li>
-                <strong>2025–2027:</strong> M.S. in Statistics,
-                American University
-                <em>(expected May 2027)</em>
-              </li>
-
-              <li>
-                <strong>2025–2026:</strong> Graduate Certificate in Data Science,
-                American University
-              </li>
-
-              <li>
-                <strong>In progress:</strong> B.A. in Mathematics,
-                Applied Mathematics concentration,
-                Southern New Hampshire University
-              </li>
-
-              <li>
-                <strong>Undergraduate Certificate:</strong> Computer Programming,
-                Southern New Hampshire University
-              </li>
-
-              <li>
-                <strong>2021–2025:</strong> B.S. in Family Science,
-                University of Maryland; minor in Humanities, Health, and Medicine
-              </li>
-            </ul>
-          </section>
-
-          <section class="content-section">
-            <h2>Links</h2>
-            <ul>
-              <li><a href="all-things-nba.html">All Things NBA</a></li>
-              <li><a href="projects.html">Projects Portfolio</a></li>
-              <li>
-                <a href="https://github.com/shawnbrown2412">
-                  GitHub Profile
-                </a>
-              </li>
-              <li><a href="contact.html">Contact</a></li>
-            </ul>
-          </section>
-
-          <section class="content-section">
-            <h2>Resume</h2>
-            <p>
-              View my resume for my education, experience, and skills.
-              <a href="Shawntay_Brown_GitHub_Resume.pdf">View Resume (PDF)</a>
-            </p>
-          </section>
-
-          <section class="content-section">
-            <h2>Contact</h2>
-            <p>
-              For professional, teaching, or project-related inquiries,
-              please visit my <a href="contact.html">Contact page</a>.
-            </p>
-          </section>
-
+            <a href="teaching.html">View Teaching</a>
+          </article>
         </div>
-      </div>
-    </main>
+      </section>
+    </div>
+  </main>
 
-    <footer class="site-footer">
-      <p>© 2026 Shawntay Brown</p>
-    </footer>
-
-  </div>
+  <footer class="site-footer">
+    <p>© 2026 Shawntay Brown</p>
+  </footer>
 </body>
 </html>
+
